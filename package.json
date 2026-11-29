@@ -12,7 +12,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.15.0",
-    "terser": "^5.36.0"
+    "terser": "^5.51.4"
   },
   "repository": {
     "type": "git",
